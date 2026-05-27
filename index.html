@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌙 Untuk Naya – Selamat Hari Raya Idul Adha 1447 H 🐄</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==================== RESET & VARIABEL ==================== */
+        :root {
+            --emerald-dark: #061a12;
+            --emerald: #0a3d2e;
+            --emerald-mid: #0d5c3f;
+            --emerald-light: #1a7a54;
+            --gold: #c9a84c;
+            --gold-light: #d4af37;
+            --gold-bright: #e8c547;
+            --gold-glow: #f0d878;
+            --white: #ffffff;
+            --cream: #f8f6f0;
+            --glass-bg: rgba(255, 255, 255, 0.04);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --text-primary: #f0e6d3;
+            --text-secondary: #d4c5a9;
+            --font-heading: 'Playfair Display', 'Georgia', serif;
+            --font-body: 'Poppins', 'Segoe UI', sans-serif;
+            --font-arabic: 'Amiri', 'Times New Roman', serif;
+            --transition-smooth: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-bounce: 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: var(--font-body);
+            background: var(--emerald-dark);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            line-height: 1.7;
+        }
+
+        #starsCanvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+
+        .crescent-moon {
+            position: fixed; top: 8%; right: 8%; width: 120px; height: 120px; z-index: 1;
+            pointer-events: none; animation: floatMoon 8s ease-in-out infinite;
+        }
+        .crescent-moon::before {
+            content: ''; position: absolute; width: 100%; height: 100%; border-radius: 50%;
+            background: radial-gradient(ellipse at 35% 35%, #fef9e0, #f0d878, #c9a84c);
+            box-shadow: 0 0 60px 20px rgba(240,216,120,0.35), 0 0 120px 40px rgba(212,175,55,0.2);
+        }
+        .crescent-moon::after {
+            content: ''; position: absolute; width: 85%; height: 85%; border-radius: 50%;
+            background: var(--emerald-dark); top: 5%; left: 22%;
+            box-shadow: inset -15px 10px 30px rgba(0,0,0,0.5);
+        }
+        @keyframes floatMoon {
+            0%,100% { transform: translateY(0) rotate(-5deg); }
+            25% { transform: translateY(-18px) rotate(-2deg); }
+            50% { transform: translateY(-8px) rotate(-7deg); }
+            75% { transform: translateY(-22px) rotate(-4deg); }
+        }
+
+        .lantern-container {
+            position: fixed; z-index: 1; pointer-events: none;
+            animation: swayLantern 5s ease-in-out infinite;
+        }
+        .lantern-container:nth-child(2) { top:5%; left:6%; animation-duration:5.5s; }
+        .lantern-container:nth-child(3) { top:3%; left:18%; animation-delay:-1.5s; animation-duration:6s; }
+        .lantern-container:nth-child(4) { top:7%; right:22%; animation-delay:-3s; animation-duration:5.2s; }
+        .lantern-container:nth-child(5) { top:4%; right:6%; animation-delay:-2s; animation-duration:6.3s; }
+
+        .lantern-string {
+            width:2px; height:55px; background:linear-gradient(to bottom, transparent, #c9a84c, #8b7328);
+            margin:0 auto; border-radius:1px;
+        }
+        .lantern-body {
+            width:36px; height:55px;
+            background:linear-gradient(180deg, #c9a84c 0%, #e8c547 20%, #f0d878 40%, #d4af37 60%, #8b6914 100%);
+            border-radius:40% 40% 35% 35%/25% 25% 30% 30%; position:relative;
+            box-shadow:0 0 25px 8px rgba(240,180,60,0.5),0 0 50px 15px rgba(200,150,40,0.25),inset 0 -10px 20px rgba(0,0,0,0.3);
+            margin:0 auto;
+        }
+        .lantern-body::before,.lantern-body::after {
+            content:''; position:absolute; left:50%; transform:translateX(-50%);
+            width:28px; height:8px; background:#8b6914; border-radius:3px;
+            box-shadow:0 0 10px rgba(200,150,30,0.6);
+        }
+        .lantern-body::before { top:-4px; }
+        .lantern-body::after { bottom:-4px; width:22px; height:6px; }
+        .lantern-tassel {
+            width:3px; height:15px; background:linear-gradient(to bottom, #8b6914, #c9a84c);
+            margin:0 auto; border-radius:0 0 2px 2px; position:relative;
+        }
+        .lantern-tassel::after {
+            content:''; position:absolute; bottom:-4px; left:50%; transform:translateX(-50%);
+            width:8px; height:8px; background:#c9a84c; border-radius:50%;
+            box-shadow:0 0 8px 3px rgba(240,180,60,0.5);
+        }
+        @keyframes swayLantern {
+            0%,100% { transform:rotate(-2.5deg); }
+            25% { transform:rotate(3deg); }
+            50% { transform:rotate(-2deg); }
+            75% { transform:rotate(3.5deg); }
+        }
+
+        .main-container {
+            position:relative; z-index:10; display:flex; flex-direction:column;
+            align-items:center; justify-content:center; min-height:100vh;
+            padding:40px 20px; text-align:center;
+        }
+
+        .hero-section { max-width:750px; width:100%; animation: fadeInUp 1.2s ease-out; }
+        .hero-icon-top { font-size:3.5rem; display:block; margin-bottom:10px; animation:floatIcon 3s ease-in-out infinite; filter:drop-shadow(0 0 20px rgba(240,216,120,0.6)); }
+        @keyframes floatIcon { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-15px);} }
+
+        /* Bagian khusus untuk nama penerima */
+        .dedication {
+            font-family: var(--font-heading);
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            color: var(--gold-light);
+            font-weight: 600;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(201,168,76,0.6);
+            letter-spacing: 0.05em;
+            animation: fadeInUp 1.2s ease-out 0.2s both;
+        }
+        .dedication i { margin:0 8px; color: var(--gold-bright); }
+
+        .hero-title {
+            font-family: var(--font-heading); font-size: clamp(2rem, 4.5vw, 3.6rem); font-weight:700;
+            color:var(--white); text-shadow:0 0 20px rgba(240,216,120,0.5),0 0 40px rgba(212,175,55,0.3);
+            margin-bottom:16px; letter-spacing:0.02em; line-height:1.3;
+        }
+        .hero-title .emoji-moon { animation:pulseGlow 2s ease-in-out infinite; }
+        .hero-title .emoji-cow { animation:pulseGlow 2s ease-in-out 0.4s infinite; }
+        @keyframes pulseGlow {
+            0%,100%{filter:drop-shadow(0 0 8px rgba(240,216,120,0.7));transform:scale(1);}
+            50%{filter:drop-shadow(0 0 22px rgba(240,216,120,1));transform:scale(1.1);}
+        }
+        .hero-subtitle { font-size:clamp(0.95rem,1.8vw,1.2rem); color:var(--text-secondary); margin-bottom:8px; }
+        .hero-arabic { font-family:var(--font-arabic); font-size:clamp(1.3rem,2.5vw,1.9rem); color:var(--gold-light); margin-bottom:30px; font-style:italic; text-shadow:0 0 15px rgba(201,168,76,0.5); direction:rtl; }
+
+        .countdown-section { margin:25px auto 35px; animation:fadeInUp 1.2s ease-out 0.2s both; }
+        .countdown-label { font-size:0.85rem; text-transform:uppercase; letter-spacing:0.15em; color:var(--gold-light); margin-bottom:14px; font-weight:500; }
+        .countdown-grid { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+        .countdown-item {
+            background:var(--glass-bg); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+            border:1px solid var(--glass-border); border-radius:18px; padding:16px 18px;
+            min-width:75px; text-align:center; box-shadow:0 8px 32px rgba(0,0,0,0.25); transition:var(--transition-smooth);
+        }
+        .countdown-item:hover { transform:translateY(-5px); box-shadow:0 12px 40px rgba(201,168,76,0.2); border-color:rgba(201,168,76,0.5); }
+        .countdown-number { font-family:var(--font-heading); font-size:2.4rem; font-weight:700; color:var(--gold-bright); text-shadow:0 0 20px rgba(232,197,71,0.5); }
+        .countdown-unit { font-size:0.7rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-secondary); margin-top:4px; }
+
+        .glass-card {
+            background:var(--glass-bg); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
+            border:1px solid var(--glass-border); border-radius:24px; padding:35px 28px;
+            margin:0 auto 30px; max-width:550px; width:100%;
+            box-shadow:0 16px 48px rgba(0,0,0,0.35); animation:fadeInUp 1.2s ease-out 0.4s both;
+        }
+        .glass-card .card-icon { font-size:2.5rem; margin-bottom:12px; display:block; }
+        .glass-card .card-text { font-size:1rem; color:var(--text-primary); line-height:1.8; white-space: pre-line; }
+        .glass-card .card-arabic { font-family:var(--font-arabic); font-size:1.5rem; color:var(--gold-light); margin:10px 0; direction:rtl; }
+
+        .btn-group { display:flex; gap:16px; flex-wrap:wrap; justify-content:center; margin-top:10px; animation:fadeInUp 1.2s ease-out 0.6s both; }
+        .btn {
+            font-family:var(--font-body); font-size:0.95rem; font-weight:500; padding:14px 30px;
+            border-radius:50px; cursor:pointer; border:none; letter-spacing:0.04em;
+            transition:var(--transition-bounce); position:relative; overflow:hidden;
+            text-decoration:none; display:inline-flex; align-items:center; gap:9px; outline:none;
+        }
+        /* Perbaikan: hilangkan karakter "?" yang salah */
+        .btn-primary {
+            background: linear-gradient(135deg, #c9a84c, #e8c547, #d4af37, #b8942e);
+            color:#1a0e00; font-weight:600; box-shadow:0 8px 28px rgba(201,168,76,0.4);
+        }
+        .btn-primary:hover { transform:translateY(-4px) scale(1.03); box-shadow:0 14px 38px rgba(232,197,71,0.55); }
+        .btn-outline {
+            background:transparent; color:var(--gold-light); border:2px solid rgba(201,168,76,0.5);
+            backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+        }
+        .btn-outline:hover { background:rgba(201,168,76,0.12); border-color:var(--gold-bright); color:var(--gold-bright); transform:translateY(-4px) scale(1.03); }
+
+        .music-toggle {
+            position:fixed; bottom:28px; right:28px; z-index:50; width:50px; height:50px;
+            border-radius:50%; background:var(--glass-bg); backdrop-filter:blur(14px);
+            border:1px solid var(--glass-border); cursor:pointer; font-size:1.2rem;
+            color:var(--gold-light); display:flex; align-items:center; justify-content:center;
+            transition:var(--transition-smooth); box-shadow:0 6px 20px rgba(0,0,0,0.3);
+        }
+        .music-toggle.playing { background:rgba(201,168,76,0.15); border-color:var(--gold-bright); animation:musicPulse 1.5s ease-in-out infinite; }
+        @keyframes musicPulse { 0%,100%{box-shadow:0 6px 20px rgba(201,168,76,0.3);} 50%{box-shadow:0 6px 35px rgba(232,197,71,0.6);} }
+
+        .modal-overlay {
+            position:fixed; inset:0; z-index:100; background:rgba(0,0,0,0.7);
+            backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center;
+            opacity:0; pointer-events:none; transition:opacity 0.4s ease; padding:20px;
+        }
+        .modal-overlay.active { opacity:1; pointer-events:all; }
+        .modal-dialog {
+            background:linear-gradient(160deg, rgba(15,40,30,0.95), rgba(10,30,22,0.98));
+            backdrop-filter:blur(24px); border:1px solid rgba(201,168,76,0.4); border-radius:24px;
+            padding:35px 28px; max-width:520px; width:100%; text-align:center;
+            box-shadow:0 24px 60px rgba(0,0,0,0.6); transform:translateY(30px) scale(0.92);
+            transition:transform 0.45s cubic-bezier(0.34,1.56,0.64,1); max-height:85vh; overflow-y:auto;
+        }
+        .modal-overlay.active .modal-dialog { transform:translateY(0) scale(1); }
+        .modal-close {
+            position:absolute; top:14px; right:18px; width:40px; height:40px; border-radius:50%;
+            border:1px solid rgba(255,255,255,0.3); background:rgba(0,0,0,0.4); color:#fff;
+            cursor:pointer; display:flex; align-items:center; justify-content:center; z-index:5;
+        }
+        .modal-title { font-family:var(--font-heading); font-size:1.6rem; color:var(--gold-bright); margin-bottom:20px; }
+        .modal-doa-arabic { font-family:var(--font-arabic); font-size:1.6rem; color:var(--gold-light); direction:rtl; line-height:2; }
+        .modal-doa-latin { font-style:italic; color:var(--text-secondary); margin:8px 0; }
+        .modal-doa-arti { color:var(--text-primary); margin:8px 0 16px; }
+
+        .confetti-piece { position:fixed; z-index:200; pointer-events:none; animation:confettiFall linear forwards; }
+        @keyframes confettiFall {
+            0%{transform:translateY(-120vh) rotate(0deg) scale(1); opacity:1;}
+            100%{transform:translateY(110vh) rotate(720deg) scale(0.3); opacity:0;}
+        }
+
+        .footer { position:relative; z-index:10; text-align:center; padding:30px 20px; animation:fadeInUp 1.2s ease-out 1s both; }
+        .footer-text { font-family:var(--font-heading); font-size:1.2rem; color:var(--gold-light); letter-spacing:0.08em; }
+        .footer-sub { font-size:0.75rem; color:var(--text-secondary); opacity:0.7; }
+
+        @keyframes fadeInUp { from{opacity:0;transform:translateY(40px);} to{opacity:1;transform:translateY(0);} }
+
+        @media (max-width:768px){
+            .crescent-moon{width:70px;height:70px;top:5%;right:5%;}
+            .lantern-container:nth-child(3),.lantern-container:nth-child(4){display:none;}
+            .lantern-body{width:26px;height:40px;}
+            .lantern-string{height:35px;}
+            .lantern-body::before,.lantern-body::after{width:20px;height:5px;}
+            .lantern-body::after{width:16px;height:4px;}
+            .lantern-tassel{height:10px;}
+            .countdown-item{min-width:60px;padding:12px;}
+            .countdown-number{font-size:1.6rem;}
+            .glass-card{padding:24px 18px;}
+            .btn{padding:12px 22px;font-size:0.85rem;}
+            .hero-title{font-size:clamp(1.6rem,5vw,2.2rem);}
+            .music-toggle{bottom:18px;right:18px;width:42px;height:42px;}
+            .dedication{font-size:clamp(1.1rem,4vw,1.5rem);}
+        }
+    </style>
+</head>
+<body>
+    <canvas id="starsCanvas"></canvas>
+    <div class="crescent-moon"></div>
+    <div class="lantern-container"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tassel"></div></div>
+    <div class="lantern-container"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tassel"></div></div>
+    <div class="lantern-container"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tassel"></div></div>
+    <div class="lantern-container"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tassel"></div></div>
+
+    <div class="main-container">
+        <div class="hero-section">
+            <span class="hero-icon-top">🕌</span>
+            
+            <!-- Bagian khusus untuk Naya -->
+            <p class="dedication">
+                <i class="fa-solid fa-heart"></i> Untuk Naya <i class="fa-solid fa-heart"></i>
+            </p>
+
+            <h1 class="hero-title">
+                <span class="emoji-moon">🌙</span> Selamat Hari Raya<br>Idul Adha 1447 H <span class="emoji-cow">🐄</span>
+            </h1>
+            <p class="hero-subtitle">
+                Mohon maaf lahir dan batin. Semoga Allah SWT menerima amal ibadah kita semua.
+            </p>
+            <p class="hero-arabic">تقبل الله منا ومنكم</p>
+        </div>
+
+        <div class="countdown-section">
+            <p class="countdown-label">⏳ Menuju Hari Raya Idul Adha 1447 H</p>
+            <div class="countdown-grid" id="countdownGrid">
+                <div class="countdown-item"><div class="countdown-number" id="countdownDays">00</div><div class="countdown-unit">Hari</div></div>
+                <div class="countdown-item"><div class="countdown-number" id="countdownHours">00</div><div class="countdown-unit">Jam</div></div>
+                <div class="countdown-item"><div class="countdown-number" id="countdownMinutes">00</div><div class="countdown-unit">Menit</div></div>
+                <div class="countdown-item"><div class="countdown-number" id="countdownSeconds">00</div><div class="countdown-unit">Detik</div></div>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <span class="card-icon">✨</span>
+            <p class="card-text">
+                Gema takbir berkumandang di ufuk raya,<br> Mengingatkan pada kisah pengorbanan yang mulia,<br>Nabi Ibrahim dan Ismail teladan hamba setia,<br>Semoga keikhlasannya menular pada kita semua.<br>Di momentum suci Idul Adha 1447 Hijriah,<br>Semoga Allah turunkan rahmat yang melimpah,<br>Menerima kurban serta setiap amal ibadah,<br>Menjadikan jiwa ini suci dan tak lagi gundah.<br>Selamat Hari Raya Idul Adha,<br>Semoga damai dan berkah merengkuh kita sekeluarga.
+            </p>
+            <p class="card-arabic">عيد أضحى مبارك</p>
+            <p class="card-text" style="font-size:0.85rem; color:var(--text-secondary);">"Eid Adha Mubarak — Selamat Hari Raya Idul Adha"</p>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn btn-primary" id="btnShare">
+                <i class="fa-solid fa-paper-plane"></i> Kirim Ucapan
+            </button>
+            <button class="btn btn-outline" id="btnDoa">
+                <i class="fa-solid fa-book-open"></i> Lihat Doa
+            </button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalDoa">
+        <div class="modal-dialog">
+            <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-title">📿 Doa Idul Adha</div>
+            <p class="modal-doa-arabic">اللَّهُمَّ تَقَبَّلْ مِنَّا صَالِحَ الأَعْمَالِ</p>
+            <p class="modal-doa-latin">Allahumma taqabbal minna shalihal a'mal</p>
+            <p class="modal-doa-arti">"Ya Allah, terimalah amal-amal shalih kami."</p>
+            <div class="modal-divider" style="width:60px;height:1px;background:linear-gradient(to right,transparent,var(--gold-light),transparent);margin:16px auto;"></div>
+            <p class="modal-doa-arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+            <p class="modal-doa-latin">Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina 'adzaban-nar</p>
+            <p class="modal-doa-arti">"Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, serta lindungilah kami dari siksa api neraka."</p>
+            <p style="color:var(--gold-light);font-weight:600;">Taqabbalallahu minna wa minkum 🤲</p>
+        </div>
+    </div>
+
+    <button class="music-toggle" id="musicToggle"><i class="fa-solid fa-music"></i></button>
+
+    <div class="footer">
+        <p class="footer-text">✨ Eid Mubarak 1447 H ✨</p>
+        <p class="footer-sub">Dipersembahkan khusus untuk Naya ❤️</p>
+    </div>
+
+    <script>
+        (function() {
+            const canvas = document.getElementById('starsCanvas');
+            const ctx = canvas.getContext('2d');
+            let stars = [];
+            function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+            resize(); window.addEventListener('resize', () => { resize(); initStars(); });
+            function initStars() {
+                stars = [];
+                for(let i=0; i<180; i++) {
+                    stars.push({
+                        x: Math.random()*canvas.width, y: Math.random()*canvas.height,
+                        radius: Math.random()*2.2+0.5, baseAlpha: Math.random()*0.7+0.3,
+                        twinkleSpeed: Math.random()*0.015+0.005,
+                        twinkleOffset: Math.random()*Math.PI*2,
+                        color: Math.random()<0.2 ? `hsl(${40+Math.random()*20},70%,${70+Math.random()*25}%)` : `hsl(0,0%,${80+Math.random()*20}%)`
+                    });
+                }
+            }
+            initStars();
+            let t = 0;
+            function animate() {
+                t += 0.016; ctx.clearRect(0,0,canvas.width,canvas.height);
+                stars.forEach(s => {
+                    const tw = Math.sin(t * s.twinkleSpeed*60 + s.twinkleOffset);
+                    s.alpha = Math.max(0.1, Math.min(1, s.baseAlpha + tw*0.35));
+                    ctx.beginPath(); ctx.arc(s.x, s.y, s.radius, 0, Math.PI*2);
+                    ctx.fillStyle = s.color; ctx.globalAlpha = s.alpha; ctx.fill();
+                    if(s.radius>1.5 && s.alpha>0.6) {
+                        ctx.beginPath(); ctx.arc(s.x, s.y, s.radius*2.5, 0, Math.PI*2);
+                        ctx.fillStyle = s.color; ctx.globalAlpha = s.alpha*0.15; ctx.fill();
+                    }
+                });
+                ctx.globalAlpha = 1; requestAnimationFrame(animate);
+            }
+            animate();
+
+            const target = new Date('2026-05-27T00:00:00+07:00');
+            const dd=document.getElementById('countdownDays'), dh=document.getElementById('countdownHours'),
+                  dm=document.getElementById('countdownMinutes'), ds=document.getElementById('countdownSeconds');
+            function tick() {
+                const diff = target - new Date();
+                if(diff<=0) { dd.textContent='00'; dh.textContent='00'; dm.textContent='00'; ds.textContent='00'; return; }
+                dd.textContent = String(Math.floor(diff/(1000*60*60*24))).padStart(2,'0');
+                dh.textContent = String(Math.floor((diff%(1000*60*60*24))/(1000*60*60))).padStart(2,'0');
+                dm.textContent = String(Math.floor((diff%(1000*60*60))/(1000*60))).padStart(2,'0');
+                ds.textContent = String(Math.floor((diff%(1000*60))/1000)).padStart(2,'0');
+            }
+            tick(); setInterval(tick,1000);
+
+            const modal = document.getElementById('modalDoa');
+            document.getElementById('btnDoa').addEventListener('click', () => { modal.classList.add('active'); document.body.style.overflow='hidden'; });
+            document.getElementById('modalClose').addEventListener('click', () => { modal.classList.remove('active'); document.body.style.overflow=''; });
+            modal.addEventListener('click', e => { if(e.target===modal) { modal.classList.remove('active'); document.body.style.overflow=''; } });
+            document.addEventListener('keydown', e => { if(e.key==='Escape' && modal.classList.contains('active')) { modal.classList.remove('active'); document.body.style.overflow=''; } });
+
+            // Kirim ucapan langsung untuk Naya
+            document.getElementById('btnShare').addEventListener('click', () => {
+                const pesan = encodeURIComponent(
+                    'Untuk Naya,\n\n' +
+                    '🌙 *Selamat Hari Raya Idul Adha 1447 H* 🐄\n\n' +
+                    'Taqabbalallahu minna wa minkum. Semoga Allah SWT menerima amal ibadah kita semua. ' +
+                    'Mohon maaf lahir dan batin. 🙏✨\n\n' +
+                    '✨ Eid Mubarak 1447 H ✨'
+                );
+                window.open(`https://wa.me/6285366653685?text=${pesan}`, '_blank');
+            });
+
+            // Musik
+            const musicBtn = document.getElementById('musicToggle');
+            let audioCtx=null, playing=false, interval=null, gainNode=null;
+            const notes = [261.63,293.66,329.63,349.23,392.00,349.23,329.63,293.66,261.63,220.00,246.94,261.63];
+            function playTone(freq, start, dur, type='sine') {
+                if(!audioCtx) return;
+                const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+                o.type=type; o.frequency.setValueAtTime(freq, start);
+                g.gain.setValueAtTime(0,start); g.gain.linearRampToValueAtTime(0.08,start+0.08);
+                g.gain.linearRampToValueAtTime(0.06,start+dur*0.7); g.gain.linearRampToValueAtTime(0,start+dur);
+                o.connect(g); if(gainNode) g.connect(gainNode); else g.connect(audioCtx.destination);
+                o.start(start); o.stop(start+dur);
+            }
+            function playMelody() {
+                if(!audioCtx||audioCtx.state==='closed') {
+                    audioCtx = new (window.AudioContext||window.webkitAudioContext)();
+                    gainNode = audioCtx.createGain(); gainNode.gain.setValueAtTime(0.25, audioCtx.currentTime);
+                    gainNode.connect(audioCtx.destination);
+                }
+                if(audioCtx.state==='suspended') audioCtx.resume();
+                const now = audioCtx.currentTime;
+                notes.forEach((f,i) => {
+                    playTone(f, now+i*0.65, 0.55, i%3===0?'triangle':'sine');
+                    if(i%2===0) playTone(f*1.5, now+i*0.65+0.02, 0.33, 'sine');
+                });
+                interval = setTimeout(() => { if(playing) playMelody(); }, notes.length*650+500);
+            }
+            musicBtn.addEventListener('click', ()=>{
+                if(playing) {
+                    playing=false; musicBtn.classList.remove('playing');
+                    musicBtn.querySelector('i').className='fa-solid fa-volume-xmark';
+                    if(interval){clearTimeout(interval); interval=null;}
+                    if(audioCtx&&audioCtx.state==='running') audioCtx.suspend();
+                } else {
+                    playing=true; musicBtn.classList.add('playing');
+                    musicBtn.querySelector('i').className='fa-solid fa-music';
+                    playMelody();
+                }
+            });
+
+            // Confetti
+            function spawnConfetti() {
+                const colors = ['#c9a84c','#d4af37','#e8c547','#f0d878','#1a7a54','#0d5c3f','#28a06d','#ffffff','#f8f6f0','#f4c542'];
+                for(let i=0;i<120;i++) {
+                    const p = document.createElement('div'); p.classList.add('confetti-piece');
+                    const s = Math.random()*10+5;
+                    p.style.cssText = `width:${s}px; height:${s*(Math.random()*1.5+0.8)}px; background:${colors[Math.floor(Math.random()*colors.length)]}; left:${Math.random()*100}%; top:-${Math.random()*30+10}px; border-radius:${Math.random()>0.5?'50%':'2px'}; animation:confettiFall ${Math.random()*2.5+2.5}s linear ${Math.random()*1.5}s forwards;`;
+                    document.body.appendChild(p);
+                    setTimeout(()=> p.remove(), (parseFloat(p.style.animationDuration)+parseFloat(p.style.animationDelay))*1000+200);
+                }
+            }
+            window.addEventListener('load', ()=> setTimeout(spawnConfetti,400));
+            document.addEventListener('dblclick', e => { if(!e.target.closest('.modal-overlay') && !e.target.closest('button')) spawnConfetti(); });
+
+            // Parallax
+            const moon = document.querySelector('.crescent-moon');
+            document.addEventListener('mousemove', e => {
+                const x = (window.innerWidth/2 - e.clientX)/80, y = (window.innerHeight/2 - e.clientY)/80;
+                if(moon && window.innerWidth>768) moon.style.transform = `translate(${x*3}px, ${y*3}px)`;
+                document.querySelectorAll('.lantern-container').forEach((l,i) => l.style.transform = `translate(${x*(i+1)*1.2}px, ${y*(i+1)*0.6}px)`);
+            });
+        })();
+    </script>
+</body>
+</html>
